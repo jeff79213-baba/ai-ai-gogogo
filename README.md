@@ -59,6 +59,24 @@ irm https://raw.githubusercontent.com/jeff79213-baba/ai-ai-gogogo/main/install.p
 
 ---
 
+## 三條路線（可隨時切換）
+
+| | 路線 A<br>免費自架 | 路線 B<br>便宜 API | 路線 C<br>頂級 API |
+|---|---|---|---|
+| 做法 | 雲端免費 GPU + 開源模型 | 付費 API，較小版本 | 付費 API，最強版本 |
+| 一支 30 鏡短片 | **約 NT$0–10** | **約 NT$57–189** | **約 NT$662–3,733** |
+| 適合 | 產量大、能等 | **每月 1–5 支** | 重要作品 |
+
+**路線不是選一個鎖死。** 任何平台都可能漲價、下架、停權，
+所以每條路線都設有備援，出問題時改設定就能切換。
+
+- 完整比較與備援方案 → [`docs/routes.md`](docs/routes.md)
+- 註冊、儲值、取金鑰步驟 → [`docs/getting-started-platforms.md`](docs/getting-started-platforms.md)
+
+> 本專案所有金額以**台幣**標示（美金放括號對照），換算基準 1 美金 ≈ 31.5 台幣。
+
+---
+
 ## 這個 repo 不會做什麼
 
 - ❌ 不會自動幫你買雲端算力
@@ -84,11 +102,14 @@ AGENTS.md              agent 的鐵則（最重要）
 install.ps1            一行安裝
 diagnose/
   detect.py            硬體唯讀偵測
-  decision.md          決策樹：規格 → 分級 → 推薦
+  decision.md          決策樹：規格 → 分級 → 推薦（含路線備援）
   report.md            體檢報告模板
 profiles/              每個分級的詳細方案
 licenses/
   matrix.md            商用白名單 / 黑名單
+docs/
+  routes.md            三條路線比較、台幣價格、出事時的備援
+  getting-started-platforms.md  各平台註冊、付費、取金鑰
 ```
 
 ---
