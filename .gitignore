@@ -1,0 +1,47 @@
+# ── 金鑰與憑證（絕對不可上傳）
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+
+# ── 個人與第三方素材（不可上傳）
+projects/
+assets/
+chars/
+masters/
+first/
+h3/
+audio/
+music/
+cut/
+output/
+out/
+worklog/
+*.mp4
+*.mov
+*.wav
+*.flac
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# ── 本機查證備註（只留在本機）
+docs/_sources.md
+_sources.md
+
+# ── 偵測產出
+diagnose/report.json
+
+# ── 系統與編輯器
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
